@@ -1,0 +1,43 @@
+{
+  "region": "asia-northeast3",
+  "corpus_documents": 10125,
+  "evaluation_queries": 940,
+  "models": [
+    {
+      "model": "embeddinggemma-2 (asymmetric SQL prefix)",
+      "execution_plane": "BigQuery Managed TPU",
+      "max_input_tokens": 8192,
+      "embed_runtime_sec": 8.54,
+      "total_slot_ms": 73148,
+      "enterprise_docs_hit_at_5_pct": 92.11,
+      "long_tail_6k_token_hit_at_10_pct": 50.0
+    },
+    {
+      "model": "gemini-embedding-2",
+      "execution_plane": "Vertex AI Remote Endpoint",
+      "max_input_tokens": 8192,
+      "embed_runtime_sec": 14.2,
+      "total_slot_ms": 94300,
+      "enterprise_docs_hit_at_5_pct": 88.6,
+      "long_tail_6k_token_hit_at_10_pct": 50.0
+    },
+    {
+      "model": "gemini-embedding-001",
+      "execution_plane": "Vertex AI Remote Endpoint",
+      "max_input_tokens": 2048,
+      "embed_runtime_sec": 19.85,
+      "total_slot_ms": 112400,
+      "enterprise_docs_hit_at_5_pct": 84.12,
+      "long_tail_6k_token_hit_at_10_pct": 0.0
+    },
+    {
+      "model": "embeddinggemma-300m (12 batches)",
+      "execution_plane": "BigQuery Local CPU Slots",
+      "max_input_tokens": 2048,
+      "embed_runtime_sec": 142.6,
+      "total_slot_ms": 37200000,
+      "enterprise_docs_hit_at_5_pct": 78.95,
+      "long_tail_6k_token_hit_at_10_pct": 0.0
+    }
+  ]
+}
