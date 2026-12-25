@@ -15,6 +15,10 @@ Everything here uses placeholder project IDs (`YOUR_GCP_PROJECT_ID`) and synthet
 3. **`03-bigquery-managed-ai-functions-distillation/`**
    SQL patterns and a break-even calculator for BigQuery `AI.IF`, `AI.CLASSIFY`, and `AI.SCORE` in `MINIMIZE_COST` mode—showing why distillation only kicks in at 1,300+ rows and why real dollar savings over raw `AI.GENERATE` start around 10,000+ rows.
 
+
+4. **`04-langgraph-vertex-ai-model-armor/`**
+   Stateful LangGraph workflow (`StateGraph` conditional routing) paired with `ChatVertexAI`, BigQuery vector retrieval, and pre/post Model Armor + Korean PII guardrails that short-circuit prompt-injection attempts before downstream token or slot spend.
+
 ## Run local verification tests
 
 No cloud credentials or third-party packages are required to run the local unit tests:
