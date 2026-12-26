@@ -32,3 +32,5 @@ python3 -m unittest discover -s tests -v
 - Medium (English): https://medium.com/@ccman82
 - Velog (Korean): https://velog.io/@ccman82
 - Google Developer Profile: https://g.dev/ccman82
+- DEV Community (English): https://dev.to/ccman82
+- Kaggle Public Benchmark Dataset: https://www.kaggle.com/datasets/ahnjaeyoon/gcp-enterprise-ai-cost-and-latency-benchmarks-2026
