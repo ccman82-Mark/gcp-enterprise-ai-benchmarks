@@ -34,3 +34,5 @@ python3 -m unittest discover -s tests -v
 - Google Developer Profile: https://g.dev/ccman82
 - DEV Community (English): https://dev.to/ccman82
 - Kaggle Public Benchmark Dataset: https://www.kaggle.com/datasets/ahnjaeyoon/gcp-enterprise-ai-cost-and-latency-benchmarks-2026
+
+- Speaker Profile & Talks (Sessionize): https://sessionize.com/jaeyoon-ahn/
